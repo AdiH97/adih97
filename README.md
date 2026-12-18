@@ -43,7 +43,7 @@ Aquí guardo lo que hago y lo que rompo.
 
 <img src="assets/bicho.svg" width="112" align="left" alt="Bicho pixel art del día">
 
-<!--bicho:inicio-->**Zzglemil** · semilla `#2522071091` · 2026-12-17<!--bicho:fin-->
+<!--bicho:inicio-->**Ranu** · semilla `#2740180138` · 2026-12-18<!--bicho:fin-->
 
 Cada día a las 00:07 UTC, una GitHub Action genera uno nuevo a partir de la fecha y lo guarda aquí. Si quieres el tuyo, en la [web](https://adihuzum.com/#bichos) puedes generar los que quieras.
 

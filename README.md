@@ -1,53 +1,38 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="adi huzumdev" width="100%">
+  <img src="assets/banner.png" alt="ADI HUZUM · índice de proyectos" width="100%">
 </p>
 
-### Hola, soy Adi.
-
-Aquí guardo lo que hago y lo que rompo.
-
-**→ [adihuzum.com](https://adihuzum.com)**
+<p align="center"><code>sys://adih97 · 04 nodos · 01 vacío</code></p>
 
 <br>
-
-#### `{·}` Proyectos
 
 <table>
   <tr>
     <td align="center" width="25%">
-      <a href="https://github.com/adih97/Monstruo"><img src="assets/covers/Monstruo.svg" width="140" alt="Portada generada de Monstruo"></a><br>
-      <a href="https://github.com/adih97/Monstruo"><b>Monstruo</b></a><br>
-      <sub>Java</sub>
+      <a href="https://github.com/adih97/Monstruo"><img src="assets/covers/Monstruo.png" width="160" alt="Onda de Monstruo"></a><br>
+      <sub><code>NODO_01 · JAVA</code></sub><br>
+      <a href="https://github.com/adih97/Monstruo"><b>MONSTRUO</b></a>
     </td>
     <td align="center" width="25%">
-      <a href="https://github.com/adih97/LCSource"><img src="assets/covers/LCSource.svg" width="140" alt="Portada generada de LCSource"></a><br>
-      <a href="https://github.com/adih97/LCSource"><b>LCSource</b></a><br>
-      <sub>C++ · fork de Last Chaos</sub>
+      <a href="https://github.com/adih97/LCSource"><img src="assets/covers/LCSource.png" width="160" alt="Onda de LCSource"></a><br>
+      <sub><code>NODO_02 · C++ · FORK</code></sub><br>
+      <a href="https://github.com/adih97/LCSource"><b>LCSOURCE</b></a>
     </td>
     <td align="center" width="25%">
-      <a href="https://github.com/adih97/apache-log4cxx"><img src="assets/covers/apache-log4cxx.svg" width="140" alt="Portada generada de apache-log4cxx"></a><br>
-      <a href="https://github.com/adih97/apache-log4cxx"><b>apache-log4cxx</b></a><br>
-      <sub>C · build para VS2017</sub>
+      <a href="https://github.com/adih97/apache-log4cxx"><img src="assets/covers/apache-log4cxx.png" width="160" alt="Onda de apache-log4cxx"></a><br>
+      <sub><code>NODO_03 · C</code></sub><br>
+      <a href="https://github.com/adih97/apache-log4cxx"><b>APACHE-LOG4CXX</b></a>
     </td>
     <td align="center" width="25%">
-      <a href="https://github.com/adih97/AD-Script"><img src="assets/covers/AD-Script.svg" width="140" alt="Portada generada de AD-Script"></a><br>
-      <a href="https://github.com/adih97/AD-Script"><b>AD-Script</b></a><br>
-      <sub>Script</sub>
+      <a href="https://github.com/adih97/AD-Script"><img src="assets/covers/AD-Script.png" width="160" alt="Onda de AD-Script"></a><br>
+      <sub><code>NODO_04 · SCRIPT</code></sub><br>
+      <a href="https://github.com/adih97/AD-Script"><b>AD-SCRIPT</b></a>
     </td>
   </tr>
 </table>
 
+<p align="center"><sub>Cada nodo lleva su propia firma de onda, calculada a partir de su nombre. En la web se mueven → <a href="https://adih97.github.io">adih97.github.io</a></sub></p>
+
 <br>
 
-#### `{·}` Bicho del día
-
-<img src="assets/bicho.svg" width="112" align="left" alt="Bicho pixel art del día">
-
-<!--bicho:inicio-->**Zorko** · semilla `#2488368758` · 2026-12-21<!--bicho:fin-->
-
-Cada día a las 00:07 UTC, una GitHub Action genera uno nuevo a partir de la fecha y lo guarda aquí. Si quieres el tuyo, en la [web](https://adihuzum.com/#bichos) puedes generar los que quieras.
-
-<br clear="left">
-<br>
-
-<p align="center"><sub>{·} hecho a mano</sub></p>
+<p align="center"><sub><code>EOF</code></sub></p>

@@ -2,8 +2,6 @@
   <img src="assets/banner.png" alt="ADI HUZUM · índice de proyectos" width="100%">
 </p>
 
-<p align="center"><code>sys://adih97 · 04 nodos · 01 vacío</code></p>
-
 <br>
 
 <table>
@@ -30,8 +28,6 @@
     </td>
   </tr>
 </table>
-
-<p align="center"><sub>Cada nodo lleva su propia firma de onda, calculada a partir de su nombre. En la web se mueven → <a href="https://adih97.github.io">adih97.github.io</a></sub></p>
 
 <br>
 
